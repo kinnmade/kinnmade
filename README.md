@@ -1,4 +1,4 @@
-# Akinmade Godspower
+# Godspower Oluwatomilade Akinmade
 
 **Computational biologist** 
 
